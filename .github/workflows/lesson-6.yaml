@@ -30,7 +30,8 @@ jobs:
         if: always()
         with:
           name: cypress-videos
-          path: frontend/cypress/videos needs: [function_test]
+          path: frontend/cypress/videos 
+    needs: [function_test]
     runs-on: ubuntu-latest
     defaults:
       run:
